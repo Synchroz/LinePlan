@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LinePlan Demo</title>
+<meta name="description" content="Manufacturing planning demo: data cleaning, machine-learning run times and finite-capacity scheduling, running in the browser on synthetic data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8590c'/%3E%3Crect x='6' y='8' width='12' height='4' rx='1' fill='white'/%3E%3Crect x='12' y='14' width='14' height='4' rx='1' fill='white'/%3E%3Crect x='8' y='20' width='10' height='4' rx='1' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true"></span><b>LinePlan</b><span class="tag" data-i18n="demoTag">live demo · synthetic data</span></div>
+  <form id="askForm" class="ask" role="search"><input id="askQ" type="search" autocomplete="off" data-i18n-ph="askPh"></form>
+  <div class="topctl">
+    <span id="clock" class="mono dim"></span>
+    <select id="lang" aria-label="Language"><option value="en">EN</option><option value="id">ID</option><option value="ja">日本語</option></select>
+    <button id="themeBtn" class="ghost" aria-label="Toggle theme">◐</button>
+  </div>
+</header>
+<div id="askOut" class="askout" hidden></div>
+<nav id="nav" class="nav"></nav>
+<main id="main">
+  <section id="p-dashboard" class="page"></section>
+  <section id="p-gantt" class="page"></section>
+  <section id="p-orders" class="page"></section>
+  <section id="p-board" class="page"></section>
+  <section id="p-compare" class="page"></section>
+  <section id="p-map" class="page"></section>
+  <section id="p-evaluation" class="page"></section>
+  <section id="p-check" class="page"></section>
+  <section id="p-scan" class="page"></section>
+  <section id="p-materials" class="page"></section>
+  <section id="p-crew" class="page"></section>
+  <section id="p-whatif" class="page"></section>
+  <section id="p-prep" class="page"></section>
+  <section id="p-ml" class="page"></section>
+  <section id="p-about" class="page"></section>
+</main>
+<aside id="drawer" class="drawer" hidden></aside>
+<div id="tip" class="tip" hidden></div>
+<div id="printArea"></div>
+<footer class="foot"><span data-i18n="footer">All companies, products, people and numbers on this page are synthetic.</span> · <a href="https://github.com/" id="repoLink" data-i18n="source">Source code</a></footer>
+<script src="js/engine.js"></script>
+<script src="js/insight.js"></script>
+<script src="js/clean.js"></script>
+<script src="js/scan.js"></script>
+<script src="js/ask.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script src="js/prep.js"></script>
+<script src="js/ml.js"></script>
+<script src="js/floor.js"></script>
+<script src="js/planning.js"></script>
+<script src="js/shop.js"></script>
+<script>boot();</script>
+</body>
+</html>
