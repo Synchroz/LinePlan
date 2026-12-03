@@ -1,0 +1,3 @@
+# Only needed to retrain the run-time model (python -m lineplan train); the demo and scheduler need nothing.
+numpy>=1.26
+scikit-learn>=1.4
