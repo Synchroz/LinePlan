@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "trim": true,
+ "collapse_spaces": true,
+ "drop_empty_rows": true,
+ "dedupe": "key",
+ "dedupe_key": ["order_id"],
+ "columns": [
+  {"source": "Order No.", "name": "order_id", "type": "text", "case": "upper", "missing": "drop"},
+  {"source": "customer", "name": "customer", "type": "category", "case": "title", "missing": "fill", "fill": "Unknown",
+   "map": {"custa": "Customer A", "custb": "Customer B", "custc": "Customer C", "custd": "Customer D", "custe": "Customer E", "custf": "Customer F"}},
+  {"source": "Item code", "name": "product", "type": "text", "case": "upper", "missing": "drop"},
+  {"source": "Qty (pcs)", "name": "qty", "type": "integer", "missing": "median", "outliers": "drop"},
+  {"source": "Due Date", "name": "due_date", "type": "date", "date_order": "auto", "date_format": "YYYY-MM-DD", "missing": "drop"},
+  {"source": "Rush?", "name": "rush", "type": "boolean", "missing": "fill", "fill": "no"}
+ ]
+}
