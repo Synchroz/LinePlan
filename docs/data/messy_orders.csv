@@ -1,0 +1,49 @@
+Order No., customer ,Item code,Item name,Qty (pcs),Due Date,Rush?,Notes,Entered by
+ORD-1001,Customer B ,P-112,Panel M-12,"1,200",2026-01-19,0,call before ship,planner
+ord-1002,Cust. F,P-111,Cover M-11,300,12.1.2026,,,-
+ORD-1003,Customer F ,P-113,Clip M-13,300,12/01/2026,no,,-
+ord-1004,Customer F ,P-112,Panel M-12,100,7 Jan 2026,N,,-
+ORD-1005,customer c,P-116,Handle M-16,300,14.1.2026,0,,-
+ORD-1006,Cust. C,P-112,Panel M-12,150,2026-01-12,no,,sales
+ORD-1007,Customer B,P-116,Handle M-16,500 pcs,12 Jan 2026,,,sales
+ord-1008,Customer D,P-101,Bracket M-01,500 pcs,8 Jan 2026,,,sales
+ord-1008,Customer D,P-101,Bracket M-01,500 pcs,8 Jan 2026,,,sales
+ORD-1009,  Customer D,P-104,Panel M-04,300,,no,n/a,planner
+ord-1010,  Customer F,P-114,Frame S-14,500,2026-01-08,no,n/a,sales
+ORD-1011,Customer D,P-113,Clip M-13,800,2026-01-08,no,call before ship,sales
+ORD-1012,Cust. B,P-106,Frame L-06,100,9.1.2026,no,,sales
+ORD-1013,customer f,P-115,Base plate L-15, 200 ,16.1.2026,0,n/a,-
+ORD-1014,CUSTOMER B,P-112,Panel M-12,1200,19.1.2026,0,,-
+ord-1015,CUSTOMER F,P-101,Bracket M-01,150,19.1.2026,0,,planner
+,,,,,,,,
+ORD-1016,CUSTOMER D,P-105,Clip M-05,?,12/01/2026,yes,,sales
+ord-1017,  Customer C,P-107,Base plate S-07,1.200,12 Jan 2026,0,call before ship,planner
+ord-1017,  Customer C,P-107,Base plate S-07,1.200,12 Jan 2026,0,call before ship,planner
+ORD-1018,  Customer C,P-111,Cover M-11,1200 pcs,15.1.2026,,call before ship,sales
+ORD-1019,Customer F ,P-102,Housing L-02, 500 ,16/01/2026,no,n/a,sales
+ORD-1020,Customer E ,P-114,Frame S-14,200 pcs,19 Jan 2026,,,planner
+ORD-1021,Cust. D,P-101,Bracket M-01,200,2026-01-07,N,,planner
+ord-1022,CUSTOMER B,P-105,Clip M-05,200,16.1.2026,no,n/a,sales
+ORD-1023,Customer E,P-104,Panel M-04,100,14/01/2026,no,,planner
+ORD-1023,Customer E,P-104,Panel M-04,100,14/01/2026,no,,planner
+ord-1024,  Customer A,P-116,Handle M-16,,07/01/2026,,call before ship,planner
+ORD-1025,customer a,P-109,Bracket L-09,150,19/01/2026,0,,-
+ORD-1026,CUSTOMER A,P-101,Bracket M-01, 1000 ,2026-01-14,no,,-
+ORD-1027,Customer F ,P-107,Base plate S-07,400,16/01/2026,no,n/a,-
+,,,,,,,,
+ORD-1028,  Customer E,P-116,Handle M-16,300,,0,n/a,sales
+ORD-1029,customer e,P-109,Bracket L-09,N/A,16 Jan 2026,0,,-
+ord-1030,Cust. D,P-104,Panel M-04,"1,000",14.1.2026,TRUE,n/a,-
+ORD-1031,  Customer D,P-108,Handle S-08, 150 ,2026-01-12,,,sales
+ORD-1032,CUSTOMER B,P-104,Panel M-04,500,9 Jan 2026,0,,sales
+ORD-1033,Customer D,P-105,Clip M-05,300,2026-01-08,0,n/a,-
+ORD-1034,Cust. B,P-116,Handle M-16,300,9.1.2026,N,,sales
+ORD-1035,CUSTOMER C,P-113,Clip M-13,800,12.1.2026,0,,sales
+ORD-1036,Customer F ,P-103,Cover S-03,500,2026-01-07,,call before ship,sales
+ORD-1037,  Customer D,P-115,Base plate L-15,100,15.1.2026,N,,sales
+ORD-1038,Cust. E,P-110,Housing M-10,150,2026-01-08,0,,sales
+ORD-1039,customer a,P-108,Handle S-08,150 pcs,13.1.2026,no,,-
+,,,,,,,,
+ORD-1040,  Customer C,P-106,Frame L-06,200,2026-01-15,,,-
+ORD-1040,  Customer C,P-106,Frame L-06,200,2026-01-15,,,-
+ORD-1999,Customer B,P-104,Panel M-04,999999,2026-05-05,no,typo?,sales
